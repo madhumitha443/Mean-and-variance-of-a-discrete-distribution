@@ -53,6 +53,8 @@ print("The Variance of arrival from feeder is %.3f "%var)
 print("The Standard deviation of arrival from feeder is %.3F "%SD)
 ~~~
 Output :
+<img width="1200" height="686" alt="image" src="https://github.com/user-attachments/assets/f634b70e-e50f-4631-8d1a-d1f9d9e81cdd" />
+<img width="932" height="180" alt="image" src="https://github.com/user-attachments/assets/7d6dfb2d-cf7a-463e-b14d-fbefcb6130fb" />
 
 Results:
 
